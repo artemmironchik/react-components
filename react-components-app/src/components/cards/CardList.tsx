@@ -1,15 +1,13 @@
-/* eslint-disable react/function-component-definition */
-/* eslint-disable react/jsx-props-no-spreading */
 import { FC } from 'react';
 import Card from '../card/Card';
 
 import IItem from '../../types/item';
 
-type CardsProps = {
+export interface CardsProps {
   cardsToDisplay: IItem[];
-};
+}
 
-const Cards: FC<CardsProps> = ({ cardsToDisplay }) => {
+const CardList: FC<CardsProps> = ({ cardsToDisplay }) => {
   return (
     <>
       {!!cardsToDisplay.length && (
@@ -24,4 +22,4 @@ const Cards: FC<CardsProps> = ({ cardsToDisplay }) => {
     </>
   );
 };
-export default Cards;
+export default CardList;

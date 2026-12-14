@@ -14,9 +14,12 @@ export default function Layout() {
           <NavLink to="/about" end className={setActive}>
             About
           </NavLink>
+          <NavLink to="/form" end className={setActive}>
+            Form
+          </NavLink>
         </nav>
       </header>
-      <main className="pb-8 flex-1 flex">
+      <main className="pb-8 flex-1 flex justify-center">
         <Outlet />
       </main>
       <footer className="border-t border-black">
@@ -30,7 +33,7 @@ export default function Layout() {
               Artem Mironchik
             </a>
           </p>
-          <p>2022</p>
+          <p>2023</p>
         </div>
       </footer>
     </div>
